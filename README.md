@@ -449,6 +449,7 @@ Tools for sound effects, music, and general audio.
 *   [Soundflower](https://rogueamoeba.com/freebies/soundflower/) - An open source kernel extension for MacOS creates a virtual audio output device that can also act as an input.
 *   [Craig Records](https://craig.chat/home/) - Multi-track voice channel recording bot for Discord.
 *   [w3schools.com/html/html5_audio.asp](http://w3schools.com/html/html5_audio.asp) - To loop audio on an HTML page
+*   [Chroma Audio Mix Doctor](https://haidood.github.io/chroma-release/tools/mix-doctor/) - Free browser-based local audio mix analyzer measuring ITU-R BS.1770 LUFS, 4x True Peak, crest factor, sub-bass mono phase correlation, stereo width, and 4-band balance with zero file uploads.
 
 
 <a name="Coding"></a>
